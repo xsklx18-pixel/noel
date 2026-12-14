@@ -14,23 +14,23 @@ export default async function TermsPage({
 
   return (
     <>
-      <header className="night-sky px-4 py-8 text-cream sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-3xl">
-          <Link href="/" className="font-display text-2xl font-semibold">
+      <header className="bg-apple-black px-6 py-10 text-white sm:px-8">
+        <div className="mx-auto max-w-[680px]">
+          <Link href="/" className="text-[21px] font-semibold tracking-[-0.02em]">
             Noel
           </Link>
         </div>
       </header>
-      <main className="section-pad mx-auto max-w-3xl">
-        <h1 className="font-display text-4xl font-semibold text-midnight">
+      <main className="section-pad mx-auto max-w-[680px] section-white">
+        <h1 className="text-[40px] font-semibold tracking-[-0.025em] text-apple-black sm:text-[48px]">
           {t("title")}
         </h1>
-        <p className="mt-2 text-sm text-midnight/55">{t("updated")}</p>
-        <p className="mt-8 text-base leading-relaxed text-midnight/80">
+        <p className="mt-3 text-[14px] text-apple-muted">{t("updated")}</p>
+        <p className="mt-10 text-[17px] leading-relaxed text-apple-black/80">
           {t("body")}
         </p>
-        <p className="mt-8">
-          <Link href="/" className="text-violet-magic hover:underline">
+        <p className="mt-12">
+          <Link href="/" className="link-blue inline-flex items-center gap-1">
             ← {tf("backHome")}
           </Link>
         </p>

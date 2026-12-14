@@ -1,11 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Menu, X } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { LocaleSwitcher } from "@/components/locale-switcher";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
@@ -20,42 +19,54 @@ const LINKS = [
 export function SiteHeader() {
   const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="absolute inset-x-0 top-0 z-40">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-5 sm:px-6 lg:px-8">
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-50 h-12 transition-[background-color,backdrop-filter] duration-300",
+        scrolled || open
+          ? "bg-apple-black/80 backdrop-blur-[20px] backdrop-saturate-150"
+          : "bg-apple-black/72 backdrop-blur-[20px] backdrop-saturate-150"
+      )}
+    >
+      <div className="mx-auto flex h-full max-w-[980px] items-center justify-between px-5 sm:px-6">
         <Link
           href="/"
-          className="font-display text-2xl font-semibold tracking-wide text-cream"
+          className="text-[19px] font-semibold tracking-[-0.02em] text-white"
         >
           Noel
         </Link>
 
-        <nav className="hidden items-center gap-6 text-sm text-cream/80 lg:flex">
+        <nav className="hidden items-center gap-8 text-[12px] text-white/80 lg:flex">
           {LINKS.map((link) => (
             <a
               key={link.key}
               href={link.href}
-              className="transition-colors hover:text-cream"
+              className="transition-opacity hover:opacity-100 hover:text-white"
             >
               {t(link.key)}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-5 lg:flex">
           <LocaleSwitcher />
-          <Button
-            asChild
-            className="bg-gold-sparkle text-midnight hover:bg-gold-sparkle/90 hover:shadow-glow-gold"
-          >
-            <a href="/#trial">{t("bookTrial")}</a>
-          </Button>
+          <a href="/#trial" className="text-[12px] text-white/80 hover:text-white">
+            {t("bookTrial")}
+          </a>
         </div>
 
         <button
           type="button"
-          className="rounded-md p-2 text-cream lg:hidden"
+          className="p-1 text-white lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -66,32 +77,22 @@ export function SiteHeader() {
 
       <div
         className={cn(
-          "border-t border-white/10 bg-midnight/95 px-4 py-4 backdrop-blur lg:hidden",
+          "border-t border-white/10 bg-apple-black/95 px-5 py-5 backdrop-blur-xl lg:hidden",
           open ? "block" : "hidden"
         )}
       >
-        <nav className="flex flex-col gap-3 text-sm text-cream/90">
+        <nav className="flex flex-col gap-4 text-[14px] text-white/90">
           {LINKS.map((link) => (
-            <a
-              key={link.key}
-              href={link.href}
-              onClick={() => setOpen(false)}
-              className="py-1"
-            >
+            <a key={link.key} href={link.href} onClick={() => setOpen(false)}>
               {t(link.key)}
             </a>
           ))}
+          <a href="/#trial" onClick={() => setOpen(false)}>
+            {t("bookTrial")}
+          </a>
         </nav>
-        <div className="mt-4 flex items-center justify-between gap-3">
+        <div className="mt-5">
           <LocaleSwitcher />
-          <Button
-            asChild
-            className="bg-gold-sparkle text-midnight hover:bg-gold-sparkle/90"
-          >
-            <a href="/#trial" onClick={() => setOpen(false)}>
-              {t("bookTrial")}
-            </a>
-          </Button>
         </div>
       </div>
     </header>

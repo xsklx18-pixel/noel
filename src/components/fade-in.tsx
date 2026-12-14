@@ -31,7 +31,7 @@ export function FadeIn({
           observer.disconnect();
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
     );
 
     observer.observe(node);
@@ -42,8 +42,8 @@ export function FadeIn({
     <div
       ref={ref}
       className={cn(
-        "transition-all duration-700 ease-out",
-        visible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
+        "transition-all duration-1000 ease-apple",
+        visible ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0",
         className
       )}
       style={{ transitionDelay: visible ? `${delayMs}ms` : undefined }}

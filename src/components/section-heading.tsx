@@ -1,4 +1,3 @@
-import { Sparkle } from "@/components/sparkle";
 import { cn } from "@/lib/utils";
 
 export function SectionHeading({
@@ -13,25 +12,12 @@ export function SectionHeading({
   className?: string;
 }) {
   return (
-    <div className={cn("mx-auto max-w-2xl text-center", className)}>
-      <h2
-        className={cn(
-          "text-3xl font-semibold md:text-4xl",
-          light ? "text-cream" : "text-midnight"
-        )}
-      >
-        <Sparkle className="mr-2 -translate-y-1" />
+    <div className={cn("mx-auto max-w-[820px] px-2 text-center", className)}>
+      <h2 className={cn("headline", light ? "text-white" : "text-apple-black")}>
         {title}
       </h2>
       {subtitle ? (
-        <p
-          className={cn(
-            "mt-3 text-base leading-relaxed md:text-lg",
-            light ? "text-cream/80" : "text-midnight/70"
-          )}
-        >
-          {subtitle}
-        </p>
+        <p className={cn("subhead", light && "subhead-on-dark")}>{subtitle}</p>
       ) : null}
     </div>
   );

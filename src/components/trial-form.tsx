@@ -7,7 +7,6 @@ import { convertFromMoscow } from "@/lib/timezone";
 import { siteConfig } from "@/content/courses";
 import { SectionHeading } from "@/components/section-heading";
 import { FadeIn } from "@/components/fade-in";
-import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
@@ -93,16 +92,18 @@ export function TrialForm() {
     }
   }
 
+  const fieldClass =
+    "h-12 rounded-xl border-0 bg-apple-gray px-4 text-[17px] text-apple-black shadow-none focus-visible:ring-2 focus-visible:ring-apple-blue/40";
+
   return (
-    <section id="trial" className="section-pad night-sky text-cream">
-      <SectionHeading light title={t("title")} subtitle={t("subtitle")} />
-      <FadeIn className="mx-auto mt-10 max-w-xl">
-        <form
-          onSubmit={onSubmit}
-          className="space-y-4 rounded-2xl border border-white/10 bg-white/95 p-6 text-midnight shadow-glow sm:p-8"
-        >
+    <section id="trial" className="section-pad section-light">
+      <SectionHeading title={t("title")} subtitle={t("subtitle")} />
+      <FadeIn className="mx-auto mt-16 max-w-[480px] md:mt-20">
+        <form onSubmit={onSubmit} className="space-y-5">
           <div className="space-y-2">
-            <Label htmlFor="name">{t("fields.name")}</Label>
+            <Label htmlFor="name" className="text-[14px] text-apple-muted">
+              {t("fields.name")}
+            </Label>
             <Input
               id="name"
               name="name"
@@ -110,11 +111,14 @@ export function TrialForm() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               autoComplete="name"
+              className={fieldClass}
             />
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="email">{t("fields.email")}</Label>
+            <Label htmlFor="email" className="text-[14px] text-apple-muted">
+              {t("fields.email")}
+            </Label>
             <Input
               id="email"
               name="email"
@@ -123,13 +127,19 @@ export function TrialForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               autoComplete="email"
+              className={fieldClass}
             />
           </div>
 
           <div className="space-y-2">
-            <Label>{t("fields.nativeLanguage")}</Label>
+            <Label className="text-[14px] text-apple-muted">
+              {t("fields.nativeLanguage")}
+            </Label>
             <Select value={nativeLanguage} onValueChange={setNativeLanguage}>
-              <SelectTrigger aria-label={t("fields.nativeLanguage")}>
+              <SelectTrigger
+                aria-label={t("fields.nativeLanguage")}
+                className={fieldClass}
+              >
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -141,9 +151,11 @@ export function TrialForm() {
           </div>
 
           <div className="space-y-2">
-            <Label>{t("fields.language")}</Label>
+            <Label className="text-[14px] text-apple-muted">
+              {t("fields.language")}
+            </Label>
             <Select value={learnLanguage} onValueChange={setLearnLanguage}>
-              <SelectTrigger aria-label={t("fields.language")}>
+              <SelectTrigger aria-label={t("fields.language")} className={fieldClass}>
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -156,9 +168,14 @@ export function TrialForm() {
           </div>
 
           <div className="space-y-2">
-            <Label>{t("fields.preferredSlot")}</Label>
+            <Label className="text-[14px] text-apple-muted">
+              {t("fields.preferredSlot")}
+            </Label>
             <Select value={preferredSlot} onValueChange={setPreferredSlot}>
-              <SelectTrigger aria-label={t("fields.preferredSlot")}>
+              <SelectTrigger
+                aria-label={t("fields.preferredSlot")}
+                className={fieldClass}
+              >
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
@@ -172,36 +189,39 @@ export function TrialForm() {
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="messenger">{t("fields.messenger")}</Label>
+            <Label htmlFor="messenger" className="text-[14px] text-apple-muted">
+              {t("fields.messenger")}
+            </Label>
             <Input
               id="messenger"
               name="messenger"
               value={messenger}
               onChange={(e) => setMessenger(e.target.value)}
               placeholder="@username"
+              className={fieldClass}
             />
           </div>
 
-          <Button
+          <button
             type="submit"
             disabled={status === "submitting"}
-            className="w-full bg-gold-sparkle text-midnight hover:bg-gold-sparkle/90 hover:shadow-glow-gold"
+            className="btn-pill mt-4 w-full disabled:opacity-50"
           >
             {status === "submitting" ? t("submitting") : t("submit")}
-          </Button>
+          </button>
 
           {status === "success" ? (
-            <p className="text-sm text-violet-magic" role="status">
+            <p className="text-center text-[15px] text-apple-blue" role="status">
               {t("success")}
             </p>
           ) : null}
           {status === "error" ? (
-            <p className="text-sm text-destructive" role="alert">
+            <p className="text-center text-[15px] text-red-600" role="alert">
               {t("error")}
             </p>
           ) : null}
           {status === "config" ? (
-            <p className="text-sm text-midnight/70" role="status">
+            <p className="text-center text-[15px] text-apple-muted" role="status">
               {t("configMissing", { email: siteConfig.contactEmail })}
             </p>
           ) : null}

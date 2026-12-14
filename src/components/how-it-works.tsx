@@ -7,19 +7,19 @@ export function HowItWorks() {
   const steps = ["1", "2", "3"] as const;
 
   return (
-    <section id="how" className="section-pad bg-cream">
+    <section id="how" className="section-pad section-light">
       <SectionHeading title={t("title")} subtitle={t("subtitle")} />
-      <div className="mx-auto mt-12 grid max-w-6xl gap-6 md:grid-cols-3">
+      <div className="mx-auto mt-20 grid max-w-[980px] gap-16 md:mt-24 md:grid-cols-3 md:gap-10">
         {steps.map((step, index) => (
           <FadeIn key={step} delayMs={index * 100}>
-            <div className="h-full rounded-2xl border border-midnight/5 bg-white/70 p-6 shadow-sm">
-              <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-violet-magic/15 font-display text-lg font-semibold text-violet-magic">
+            <div className="text-center">
+              <p className="text-[48px] font-semibold tracking-[-0.03em] text-apple-blue">
                 {step}
-              </div>
-              <h3 className="text-xl font-semibold text-midnight">
+              </p>
+              <h3 className="mt-4 text-[24px] font-semibold tracking-[-0.02em] text-apple-black sm:text-[28px]">
                 {t(`steps.${step}.title`)}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-midnight/70">
+              <p className="mx-auto mt-3 max-w-[280px] text-[17px] leading-snug text-apple-muted">
                 {t(`steps.${step}.body`)}
               </p>
             </div>

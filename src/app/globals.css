@@ -4,31 +4,32 @@
 
 @layer base {
   :root {
-    --background: 40 67% 96%;
-    --foreground: 255 52% 17%;
+    --background: 240 5% 96%;
+    --foreground: 240 4% 11%;
     --card: 0 0% 100%;
-    --card-foreground: 255 52% 17%;
+    --card-foreground: 240 4% 11%;
     --popover: 0 0% 100%;
-    --popover-foreground: 255 52% 17%;
-    --primary: 252 100% 68%;
+    --popover-foreground: 240 4% 11%;
+    --primary: 211 100% 50%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 255 40% 94%;
-    --secondary-foreground: 255 52% 17%;
-    --muted: 40 40% 93%;
-    --muted-foreground: 255 20% 40%;
-    --accent: 42 89% 64%;
-    --accent-foreground: 255 52% 17%;
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 4% 11%;
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 3% 46%;
+    --accent: 211 100% 50%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
-    --border: 40 25% 88%;
-    --input: 40 25% 88%;
-    --ring: 252 100% 68%;
-    --radius: 0.875rem;
+    --border: 240 5% 90%;
+    --input: 240 5% 90%;
+    --ring: 211 100% 50%;
+    --radius: 980px;
 
-    --midnight: #1e1442;
-    --magic-violet: #7b5cff;
-    --sparkle-gold: #f5c451;
-    --cream: #fbf7ef;
+    --apple-black: #1d1d1f;
+    --apple-gray: #f5f5f7;
+    --apple-blue: #2997ff;
+    --apple-blue-hover: #0077ed;
+    --apple-muted: #86868b;
   }
 
   * {
@@ -40,14 +41,20 @@
   }
 
   body {
-    @apply bg-cream text-midnight font-sans antialiased;
+    @apply bg-apple-gray text-apple-black antialiased;
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    letter-spacing: -0.011em;
   }
 
   h1,
   h2,
   h3,
   h4 {
-    @apply font-display tracking-tight;
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "SF Pro Display",
+      "Helvetica Neue", Helvetica, Arial, sans-serif;
+    letter-spacing: -0.022em;
+    font-weight: 600;
   }
 }
 
@@ -56,23 +63,44 @@
     text-wrap: balance;
   }
 
-  .hero-orb {
-    background: radial-gradient(
-      circle,
-      rgba(123, 92, 255, 0.45) 0%,
-      rgba(245, 196, 81, 0.12) 40%,
-      transparent 70%
-    );
-  }
-
-  .night-sky {
-    background:
-      radial-gradient(ellipse at top, rgba(123, 92, 255, 0.28), transparent 55%),
-      linear-gradient(180deg, #120a2e 0%, #1e1442 55%, #2a1b5c 100%);
-  }
-
   .section-pad {
-    @apply px-4 py-16 sm:px-6 md:py-24 lg:px-8;
+    @apply px-6 py-28 sm:px-8 md:py-36 lg:px-12;
+  }
+
+  .section-dark {
+    @apply bg-apple-black text-white;
+  }
+
+  .section-light {
+    @apply bg-apple-gray text-apple-black;
+  }
+
+  .section-white {
+    @apply bg-white text-apple-black;
+  }
+
+  .headline {
+    @apply text-center text-[40px] font-semibold leading-[1.05] tracking-[-0.025em] sm:text-[56px] md:text-[64px] lg:text-[80px];
+  }
+
+  .subhead {
+    @apply mx-auto mt-4 max-w-[640px] text-center text-[19px] font-normal leading-[1.42] tracking-[0.012em] text-apple-muted sm:text-[21px] md:text-[24px] md:leading-[1.333];
+  }
+
+  .subhead-on-dark {
+    @apply text-white/70;
+  }
+
+  .link-blue {
+    @apply text-[17px] text-apple-blue transition-colors hover:underline;
+  }
+
+  .btn-pill {
+    @apply inline-flex h-11 items-center justify-center rounded-full bg-apple-blue px-5 text-[17px] font-normal text-white transition-colors hover:bg-apple-blue-hover;
+  }
+
+  .btn-pill-light {
+    @apply inline-flex h-11 items-center justify-center rounded-full bg-white px-5 text-[17px] font-normal text-apple-black transition-opacity hover:opacity-90;
   }
 }
 

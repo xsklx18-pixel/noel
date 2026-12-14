@@ -9,32 +9,30 @@ export function TeachersSection() {
   const tc = useTranslations("courses.languages");
 
   return (
-    <section id="teachers" className="section-pad bg-cream">
+    <section id="teachers" className="section-pad section-light">
       <SectionHeading title={t("title")} subtitle={t("subtitle")} />
-      <div className="mx-auto mt-12 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto mt-20 grid max-w-[980px] gap-12 sm:grid-cols-2 md:mt-24 lg:grid-cols-4 lg:gap-8">
         {teachers.map((teacher, index) => (
           <FadeIn key={teacher.id} delayMs={index * 80}>
-            <article className="h-full overflow-hidden rounded-2xl border border-midnight/5 bg-white shadow-sm">
-              <div className="relative aspect-[4/5] bg-violet-magic/10">
+            <article className="text-center">
+              <div className="relative mx-auto aspect-square w-full max-w-[240px] overflow-hidden rounded-[28px] bg-[#e8e8ed]">
                 <Image
                   src={teacher.photo}
                   alt={t(teacher.nameKey)}
                   fill
                   className="object-cover"
-                  sizes="(max-width: 640px) 100vw, 25vw"
+                  sizes="240px"
                 />
               </div>
-              <div className="p-5">
-                <h3 className="font-display text-xl font-semibold text-midnight">
-                  {t(teacher.nameKey)}
-                </h3>
-                <p className="mt-1 text-xs font-medium uppercase tracking-wide text-violet-magic">
-                  {teacher.languages.map((lang) => tc(lang)).join(" · ")}
-                </p>
-                <p className="mt-3 text-sm leading-relaxed text-midnight/70">
-                  {t(teacher.bioKey)}
-                </p>
-              </div>
+              <h3 className="mt-6 text-[24px] font-semibold tracking-[-0.02em] text-apple-black">
+                {t(teacher.nameKey)}
+              </h3>
+              <p className="mt-1 text-[14px] text-apple-blue">
+                {teacher.languages.map((lang) => tc(lang)).join(" · ")}
+              </p>
+              <p className="mx-auto mt-3 max-w-[220px] text-[14px] leading-snug text-apple-muted">
+                {t(teacher.bioKey)}
+              </p>
             </article>
           </FadeIn>
         ))}

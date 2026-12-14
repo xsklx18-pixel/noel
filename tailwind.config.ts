@@ -10,23 +10,26 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        midnight: "#1E1442",
+        apple: {
+          black: "#1d1d1f",
+          gray: "#f5f5f7",
+          blue: "#2997ff",
+          "blue-hover": "#0077ed",
+          muted: "#86868b",
+        },
+        midnight: "#1d1d1f",
         violet: {
-          magic: "#7B5CFF",
+          magic: "#6e6e73",
         },
         gold: {
-          sparkle: "#F5C451",
+          sparkle: "#2997ff",
         },
-        cream: "#FBF7EF",
-        indigo: {
-          product: "#3B3FBF",
-        },
-        coral: "#FF6B4A",
+        cream: "#f5f5f7",
         course: {
-          english: "#3B82F6",
-          japanese: "#EC4899",
-          korean: "#34D399",
-          chinese: "#EF4444",
+          english: "#0071e3",
+          japanese: "#bf4800",
+          korean: "#008009",
+          chinese: "#de071c",
         },
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
@@ -63,17 +66,32 @@ const config: Config = {
         ring: "hsl(var(--ring))",
       },
       fontFamily: {
-        display: ["var(--font-display)", "serif"],
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        sans: [
+          "var(--font-sans)",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "SF Pro Text",
+          "SF Pro Display",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial",
+          "sans-serif",
+        ],
+        display: [
+          "var(--font-sans)",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "SF Pro Display",
+          "Helvetica Neue",
+          "Helvetica",
+          "Arial",
+          "sans-serif",
+        ],
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
-      },
-      boxShadow: {
-        glow: "0 0 24px rgba(123, 92, 255, 0.35)",
-        "glow-gold": "0 0 24px rgba(245, 196, 81, 0.45)",
+        lg: "18px",
+        md: "12px",
+        sm: "8px",
       },
       keyframes: {
         "accordion-down": {
@@ -84,25 +102,18 @@ const config: Config = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
-        twinkle: {
-          "0%, 100%": { opacity: "0.35" },
-          "50%": { opacity: "1" },
-        },
         "fade-up": {
-          from: { opacity: "0", transform: "translateY(16px)" },
+          from: { opacity: "0", transform: "translateY(24px)" },
           to: { opacity: "1", transform: "translateY(0)" },
-        },
-        float: {
-          "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-8px)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
-        twinkle: "twinkle 3s ease-in-out infinite",
-        "fade-up": "fade-up 0.7s ease-out both",
-        float: "float 6s ease-in-out infinite",
+        "fade-up": "fade-up 0.9s cubic-bezier(0.25, 0.1, 0.25, 1) both",
+      },
+      transitionTimingFunction: {
+        apple: "cubic-bezier(0.25, 0.1, 0.25, 1)",
       },
     },
   },

@@ -7,16 +7,25 @@ export function RefundSection() {
   const t = useTranslations("refund");
 
   return (
-    <section id="refund" className="section-pad bg-cream pt-0 md:pt-0">
-      <FadeIn className="mx-auto max-w-3xl rounded-2xl border border-midnight/5 bg-white p-8 shadow-sm">
-        <SectionHeading title={t("title")} subtitle={t("subtitle")} />
-        <ul className="mt-8 space-y-3 text-sm leading-relaxed text-midnight/75">
-          <li className="rounded-xl bg-cream px-4 py-3">{t("full")}</li>
-          <li className="rounded-xl bg-cream px-4 py-3">{t("prorated")}</li>
-          <li className="rounded-xl bg-cream px-4 py-3">
-            {t("contact", { email: siteConfig.contactEmail })}
-          </li>
-        </ul>
+    <section id="refund" className="section-pad section-light">
+      <SectionHeading title={t("title")} subtitle={t("subtitle")} />
+      <FadeIn className="mx-auto mt-16 max-w-[680px] space-y-8 text-center md:mt-20">
+        <p className="text-[21px] leading-snug tracking-[-0.01em] text-apple-black sm:text-[24px]">
+          {t("full")}
+        </p>
+        <p className="text-[21px] leading-snug tracking-[-0.01em] text-apple-black sm:text-[24px]">
+          {t("prorated")}
+        </p>
+        <p className="text-[17px] text-apple-muted">
+          {t("contact", { email: siteConfig.contactEmail })}
+        </p>
+        <a
+          href={`mailto:${siteConfig.contactEmail}`}
+          className="link-blue inline-flex items-center gap-1"
+        >
+          {siteConfig.contactEmail}
+          <span aria-hidden>›</span>
+        </a>
       </FadeIn>
     </section>
   );
