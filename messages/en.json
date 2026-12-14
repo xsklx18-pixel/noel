@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "title": "Noel — Online language school",
+    "description": "Learn English, Japanese, Korean, or Chinese live on Zoom with native teachers. Small groups for adult beginners. Book a free trial."
+  },
+  "nav": {
+    "how": "How it works",
+    "courses": "Courses",
+    "teachers": "Teachers",
+    "schedule": "Schedule",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "bookTrial": "Book free trial"
+  },
+  "hero": {
+    "eyebrow": "Online language school",
+    "title": "Learning a language feels like magic",
+    "subtitle": "Live Zoom classes with native teachers. Small groups of up to 7 adult beginners. English, Japanese, Korean, and Chinese.",
+    "cta": "Book a free trial",
+    "secondary": "See how it works"
+  },
+  "how": {
+    "title": "How it works",
+    "subtitle": "Three simple steps from curiosity to your first live class.",
+    "steps": {
+      "1": {
+        "title": "Book a free trial",
+        "body": "Tell us your goals and preferred time. We match you with a group."
+      },
+      "2": {
+        "title": "Join a small group",
+        "body": "Max 7 students, 10-lesson cycles designed for adult beginners (18+)."
+      },
+      "3": {
+        "title": "Learn live on Zoom",
+        "body": "Native teachers, clear structure, and progress you can feel each week."
+      }
+    }
+  },
+  "courses": {
+    "title": "Language courses",
+    "subtitle": "Four languages. Clear beginner paths. Prep tracks coming soon.",
+    "languages": {
+      "english": "English",
+      "japanese": "Japanese",
+      "korean": "Korean",
+      "chinese": "Chinese"
+    },
+    "levels": {
+      "beginner1": "Beginner 1",
+      "beginner2": "Beginner 2",
+      "prep": "Exam prep"
+    },
+    "comingSoon": "Coming soon",
+    "prepHint": {
+      "english": "IELTS / Cambridge prep",
+      "japanese": "JLPT N5–N4 prep",
+      "korean": "TOPIK I prep",
+      "chinese": "HSK prep"
+    }
+  },
+  "teachers": {
+    "title": "Meet our teachers",
+    "subtitle": "Native speakers who teach adults with patience, clarity, and care.",
+    "people": {
+      "maya": {
+        "name": "Maya",
+        "bio": "Native English teacher focused on confident speaking for beginners."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "bio": "Tokyo-based Japanese teacher who makes kana and everyday conversation click."
+      },
+      "jiwoo": {
+        "name": "Jiwoo",
+        "bio": "Seoul native helping students build natural Korean for real life."
+      },
+      "lin": {
+        "name": "Lin",
+        "bio": "Mandarin teacher who guides beginners from tones to practical conversation."
+      }
+    }
+  },
+  "schedule": {
+    "title": "Group schedule",
+    "subtitle": "Times shown for Moscow, Seoul, and UTC. Groups stay small — max 7 students.",
+    "columns": {
+      "group": "Group",
+      "moscow": "Moscow",
+      "seoul": "Seoul",
+      "utc": "UTC"
+    },
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    },
+    "anyLanguage": "Free trial (any language)",
+    "note": "Exact Zoom links are sent after enrollment. Schedule may vary by cohort."
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "subtitle": "One clear price per 10-lesson cycle. No hidden fees.",
+    "amountLabel": "per 10 lessons",
+    "perLesson": "About {amount} per lesson",
+    "features": {
+      "live": "Live Zoom classes with a native teacher",
+      "group": "Small groups — max 7 students",
+      "cycle": "Structured 10-lesson cycle",
+      "adults": "Designed for adult beginners (18+)"
+    },
+    "paymentsTitle": "Payment methods",
+    "stripe": "Card via Stripe",
+    "stripeCta": "Pay with card",
+    "stripeTodo": "Stripe Checkout will open here once payment links are configured.",
+    "crypto": "Crypto USDT via Bybit",
+    "cryptoCta": "Pay with USDT",
+    "cryptoHint": "For students in Russia and others who prefer crypto. Contact us on Telegram to complete Bybit USDT payment."
+  },
+  "refund": {
+    "title": "Refund policy",
+    "subtitle": "Straightforward and fair.",
+    "full": "Full refund if you cancel before lesson 2.",
+    "prorated": "After lesson 2 begins, unused lessons are refunded on a prorated basis.",
+    "contact": "Email {email} to request a refund."
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Quick answers before you book.",
+    "items": {
+      "1": {
+        "q": "Who is Noel for?",
+        "a": "Adult beginners (18+) who want live, structured classes — not self-paced apps."
+      },
+      "2": {
+        "q": "Which languages can I learn?",
+        "a": "English, Japanese, Korean, and Chinese. Each has Beginner 1 and Beginner 2; exam-prep tracks are coming soon."
+      },
+      "3": {
+        "q": "How big are the groups?",
+        "a": "Maximum 7 students per group so everyone gets speaking time."
+      },
+      "4": {
+        "q": "What timezone are classes in?",
+        "a": "We publish Moscow, Seoul, and UTC times for every slot so you can pick what fits."
+      },
+      "5": {
+        "q": "How do I pay from Russia?",
+        "a": "Card payments run through Stripe where available. You can also pay with USDT via Bybit — message us on Telegram."
+      },
+      "6": {
+        "q": "Is the trial really free?",
+        "a": "Yes. Book a free trial, meet a teacher, and decide if a 10-lesson cycle is right for you."
+      }
+    }
+  },
+  "trial": {
+    "title": "Book a free trial",
+    "subtitle": "Share a few details and we will confirm by email.",
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "nativeLanguage": "Native language",
+      "preferredSlot": "Preferred time slot",
+      "messenger": "Telegram or KakaoTalk (optional)",
+      "language": "Language you want to learn"
+    },
+    "nativeOptions": {
+      "russian": "Russian",
+      "korean": "Korean",
+      "other": "Other"
+    },
+    "submit": "Request free trial",
+    "submitting": "Sending…",
+    "success": "Thank you! Check your email for confirmation. We will follow up shortly.",
+    "error": "Something went wrong. Please try again or email us directly.",
+    "configMissing": "Bookings are temporarily unavailable. Please email {email} or message us on Telegram."
+  },
+  "footer": {
+    "tagline": "Online language school for adult beginners.",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "telegram": "Telegram",
+    "rights": "© {year} Noel. All rights reserved.",
+    "backHome": "Back to home"
+  },
+
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: March 14, 2026",
+    "body": "We collect the information you submit on the trial form (name, email, language preferences, and optional messenger handle) to schedule classes and communicate with you. Booking data is stored in our database. We do not sell your personal data. Contact {email} for privacy requests."
+  },
+  "terms": {
+    "title": "Terms of service",
+    "updated": "Last updated: March 14, 2026",
+    "body": "Noel provides live online language classes for adults. Enrollment is for 10-lesson cycles in groups of up to 7. Refunds: full refund before lesson 2; prorated thereafter. Class times may adjust between cohorts with notice. By booking a trial you agree to be contacted about scheduling."
+  },
+  "locale": {
+    "en": "EN",
+    "ru": "RU",
+    "switchTo": "Language"
+  }
+}

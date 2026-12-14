@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 67% 96%;
+    --foreground: 255 52% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 255 52% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 255 52% 17%;
+    --primary: 252 100% 68%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 255 40% 94%;
+    --secondary-foreground: 255 52% 17%;
+    --muted: 40 40% 93%;
+    --muted-foreground: 255 20% 40%;
+    --accent: 42 89% 64%;
+    --accent-foreground: 255 52% 17%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 25% 88%;
+    --input: 40 25% 88%;
+    --ring: 252 100% 68%;
+    --radius: 0.875rem;
+
+    --midnight: #1e1442;
+    --magic-violet: #7b5cff;
+    --sparkle-gold: #f5c451;
+    --cream: #fbf7ef;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-midnight font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hero-orb {
+    background: radial-gradient(
+      circle,
+      rgba(123, 92, 255, 0.45) 0%,
+      rgba(245, 196, 81, 0.12) 40%,
+      transparent 70%
+    );
+  }
+
+  .night-sky {
+    background:
+      radial-gradient(ellipse at top, rgba(123, 92, 255, 0.28), transparent 55%),
+      linear-gradient(180deg, #120a2e 0%, #1e1442 55%, #2a1b5c 100%);
+  }
+
+  .section-pad {
+    @apply px-4 py-16 sm:px-6 md:py-24 lg:px-8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
