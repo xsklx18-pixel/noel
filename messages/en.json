@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Noel — Online language school",
-    "description": "Learn English, Japanese, Korean, or Chinese live on Zoom with native teachers. Small groups for adult beginners. Book a free trial."
+    "description": "Learn English, Japanese, Korean, or Chinese live on Zoom — from basics to full skills through series, anime, real-life dialogue, and deep analysis of natural speech."
   },
   "nav": {
     "how": "How it works",
@@ -15,7 +15,7 @@
   "hero": {
     "eyebrow": "Online language school",
     "title": "Learning a language feels like magic",
-    "subtitle": "Live Zoom classes with native teachers. Small groups of up to 7 adult beginners. English, Japanese, Korean, and Chinese.",
+    "subtitle": "Live Zoom classes with native teachers. Learn through series, anime, real-life dialogue, and deep analysis — so natural speech finally clicks and you can use it.",
     "cta": "Book a free trial",
     "secondary": "See how it works"
   },
@@ -33,13 +33,13 @@
       },
       "3": {
         "title": "Learn live on Zoom",
-        "body": "Native teachers, clear structure, and progress you can feel each week."
+        "body": "Native teachers unpack real speech from series, anime, and dialogue — then you practice until you can use it."
       }
     }
   },
   "courses": {
     "title": "Language courses",
-    "subtitle": "Four languages. One clear path for adult beginners on live Zoom: start from zero, build everyday conversation, then exam prep when you are ready.",
+    "subtitle": "Four languages. From basics to full skills — through series, anime, real-life dialogue, and deep analysis, so you grasp natural spoken language and can use it.",
     "languages": {
       "english": "English",
       "japanese": "Japanese",
@@ -47,89 +47,89 @@
       "chinese": "Chinese"
     },
     "levels": {
-      "beginner1": "Foundations",
-      "beginner2": "Everyday",
-      "prep": "Exam prep"
+      "beginner1": "Basics",
+      "beginner2": "Natural speech",
+      "prep": "Full skills"
     },
     "comingSoon": "Coming soon",
     "tracks": {
       "english": {
         "beginner1": {
-          "name": "Foundations",
-          "blurb": "Sounds, core grammar, and survival phrases — speak from the first lessons."
+          "name": "Basics",
+          "blurb": "Sounds, core grammar, and first phrases — while you start hearing how English really sounds."
         },
         "beginner2": {
-          "name": "Everyday English",
-          "blurb": "Daily life, work small talk, and clearer conversation in real situations."
+          "name": "Natural speech",
+          "blurb": "Series clips and real-life dialogue, analyzed deeply so natural English sticks and you can use it."
         },
         "prep": {
-          "name": "Exam foundations",
-          "blurb": "Cambridge A2 Key and IELTS starter skills — when Foundations and Everyday are solid."
+          "name": "Full skills",
+          "blurb": "Confident listening, speaking, reading, and writing across real situations — same media-driven method."
         }
       },
       "japanese": {
         "beginner1": {
-          "name": "Kana & basics",
-          "blurb": "Hiragana, katakana, greetings, and the first sentence patterns."
+          "name": "Basics",
+          "blurb": "Hiragana, katakana, and first patterns — building the base to hear real Japanese."
         },
         "beginner2": {
-          "name": "Everyday Japanese",
-          "blurb": "Daily conversation, polite forms, and essential kanji for real life."
+          "name": "Natural speech",
+          "blurb": "Anime, series, and everyday dialogue with deep analysis of how natives actually speak."
         },
         "prep": {
-          "name": "JLPT N5–N4",
-          "blurb": "Exam-focused practice after you can handle everyday Japanese."
+          "name": "Full skills",
+          "blurb": "Full spoken and written Japanese you can use — from media nuance to real conversations."
         }
       },
       "korean": {
         "beginner1": {
-          "name": "Hangul & basics",
-          "blurb": "Hangul, pronunciation, greetings, and the first polite patterns."
+          "name": "Basics",
+          "blurb": "Hangul, pronunciation, and first polite patterns — ready to decode real Korean speech."
         },
         "beginner2": {
-          "name": "Everyday Korean",
-          "blurb": "Daily conversation, speech levels, and grammar you actually use."
+          "name": "Natural speech",
+          "blurb": "Series, dramas, and real-life dialogue broken down so natural Korean becomes usable."
         },
         "prep": {
-          "name": "TOPIK I",
-          "blurb": "TOPIK levels 1–2 prep once everyday Korean feels comfortable."
+          "name": "Full skills",
+          "blurb": "Complete skills for real life — listening, speaking, and nuance from the same media method."
         }
       },
       "chinese": {
         "beginner1": {
-          "name": "Pinyin & tones",
-          "blurb": "Pinyin, tones, first characters, and greetings you can use right away."
+          "name": "Basics",
+          "blurb": "Pinyin, tones, and first characters — the base for hearing natural Mandarin."
         },
         "beginner2": {
-          "name": "Everyday Mandarin",
-          "blurb": "Practical conversation, useful characters, and patterns for daily life."
+          "name": "Natural speech",
+          "blurb": "Series and real-life dialogue with deep analysis of tones, rhythm, and how people actually talk."
         },
         "prep": {
-          "name": "HSK 1–2",
-          "blurb": "Beginner HSK prep after tones and everyday Mandarin click."
+          "name": "Full skills",
+          "blurb": "Full Mandarin skills you can use — conversation, media, and everyday situations."
         }
       }
     }
   },
   "teachers": {
     "title": "Meet our teachers",
-    "subtitle": "Native speakers who teach adults with patience, clarity, and care.",
+    "subtitle": "Native speakers who unpack real speech — series, dialogue, nuance — so you can use it.",
     "people": {
       "maya": {
         "name": "Maya",
-        "bio": "Native English teacher focused on confident speaking for beginners."
+        "bio": "Native English teacher who turns series and real dialogue into speech you can use."
       },
       "yuki": {
         "name": "Yuki",
-        "bio": "Tokyo-based Japanese teacher who makes kana and everyday conversation click."
+        "bio": "Tokyo-based teacher who analyzes anime and everyday Japanese until it feels natural."
       },
       "jiwoo": {
         "name": "Jiwoo",
-        "bio": "Seoul native helping students build natural Korean for real life."
+        "bio": "Seoul native who breaks down dramas and real conversation into usable Korean."
       },
       "lin": {
         "name": "Lin",
-        "bio": "Mandarin teacher who guides beginners from tones to practical conversation."
+        "bio": "Mandarin teacher who uses series and dialogue analysis so tones and speech finally click."
       }
     }
   },
@@ -163,7 +163,7 @@
       "live": "Live Zoom classes with a native teacher",
       "group": "Small groups — max 7 students",
       "cycle": "Structured 10-lesson cycle",
-      "adults": "Designed for adult beginners (18+)"
+      "adults": "Basics through full skills via real speech (18+)"
     },
     "paymentsTitle": "Payment methods",
     "stripe": "Card via Stripe",
@@ -186,11 +186,11 @@
     "items": {
       "1": {
         "q": "Who is Noel for?",
-        "a": "Adult beginners (18+) who want live, structured classes — not self-paced apps."
+        "a": "Adults (18+) who want live Zoom classes and to understand natural spoken language — through series, anime, real-life dialogue, and deep analysis — not self-paced apps."
       },
       "2": {
         "q": "Which languages can I learn?",
-        "a": "English, Japanese, Korean, and Chinese. Each language follows the same path: Foundations → Everyday conversation → exam prep (Cambridge/IELTS starter, JLPT N5–N4, TOPIK I, or HSK 1–2) coming soon."
+        "a": "English, Japanese, Korean, and Chinese. Each track goes Basics → Natural speech → Full skills. The core method is learning through series, anime, real-life dialogue, and deep analysis so you can actually use the language."
       },
       "3": {
         "q": "How big are the groups?",
@@ -233,7 +233,7 @@
     "configMissing": "Bookings are temporarily unavailable. Please email {email} or message us on Telegram."
   },
   "footer": {
-    "tagline": "Online language school for adult beginners.",
+    "tagline": "Online language school — natural speech through series, dialogue, and deep analysis.",
     "contact": "Contact",
     "legal": "Legal",
     "privacy": "Privacy policy",
