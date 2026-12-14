@@ -2,7 +2,7 @@ export type CourseLanguage = "english" | "japanese" | "korean" | "chinese";
 
 export type CourseLevel = {
   id: string;
-  /** messages key under courses.levels.* */
+  /** messages key under courses.tracks.<lang>.* and courses.levels.* */
   levelKey: "beginner1" | "beginner2" | "prep";
   comingSoon?: boolean;
 };

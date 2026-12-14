@@ -22,21 +22,20 @@ export function CoursesSection() {
               <h3 className="mt-3 text-[28px] font-semibold tracking-[-0.02em] text-apple-black">
                 {t(`languages.${course.id}`)}
               </h3>
-              <ul className="mt-6 space-y-3 text-[17px] text-apple-muted">
+              <ul className="mt-6 space-y-5 text-left sm:text-center">
                 {course.levels.map((level) => (
                   <li key={level.id}>
+                    <p className="text-[17px] font-semibold tracking-[-0.01em] text-apple-black">
+                      {t(`tracks.${course.id}.${level.levelKey}.name`)}
+                    </p>
+                    <p className="mt-1 text-[15px] leading-snug text-apple-muted">
+                      {t(`tracks.${course.id}.${level.levelKey}.blurb`)}
+                    </p>
                     {level.comingSoon ? (
-                      <>
-                        <span className="text-apple-black/70">
-                          {t(`prepHint.${course.id}`)}
-                        </span>
-                        <span className="mt-1 block text-[12px] uppercase tracking-[0.08em] text-apple-muted">
-                          {t("comingSoon")}
-                        </span>
-                      </>
-                    ) : (
-                      t(`levels.${level.levelKey}`)
-                    )}
+                      <p className="mt-1.5 text-[12px] uppercase tracking-[0.08em] text-apple-muted">
+                        {t("comingSoon")}
+                      </p>
+                    ) : null}
                   </li>
                 ))}
               </ul>

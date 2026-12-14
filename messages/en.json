@@ -39,7 +39,7 @@
   },
   "courses": {
     "title": "Language courses",
-    "subtitle": "Four languages. Clear beginner paths. Prep tracks coming soon.",
+    "subtitle": "Four languages. One clear path for adult beginners on live Zoom: start from zero, build everyday conversation, then exam prep when you are ready.",
     "languages": {
       "english": "English",
       "japanese": "Japanese",
@@ -47,16 +47,68 @@
       "chinese": "Chinese"
     },
     "levels": {
-      "beginner1": "Beginner 1",
-      "beginner2": "Beginner 2",
+      "beginner1": "Foundations",
+      "beginner2": "Everyday",
       "prep": "Exam prep"
     },
     "comingSoon": "Coming soon",
-    "prepHint": {
-      "english": "IELTS / Cambridge prep",
-      "japanese": "JLPT N5–N4 prep",
-      "korean": "TOPIK I prep",
-      "chinese": "HSK prep"
+    "tracks": {
+      "english": {
+        "beginner1": {
+          "name": "Foundations",
+          "blurb": "Sounds, core grammar, and survival phrases — speak from the first lessons."
+        },
+        "beginner2": {
+          "name": "Everyday English",
+          "blurb": "Daily life, work small talk, and clearer conversation in real situations."
+        },
+        "prep": {
+          "name": "Exam foundations",
+          "blurb": "Cambridge A2 Key and IELTS starter skills — when Foundations and Everyday are solid."
+        }
+      },
+      "japanese": {
+        "beginner1": {
+          "name": "Kana & basics",
+          "blurb": "Hiragana, katakana, greetings, and the first sentence patterns."
+        },
+        "beginner2": {
+          "name": "Everyday Japanese",
+          "blurb": "Daily conversation, polite forms, and essential kanji for real life."
+        },
+        "prep": {
+          "name": "JLPT N5–N4",
+          "blurb": "Exam-focused practice after you can handle everyday Japanese."
+        }
+      },
+      "korean": {
+        "beginner1": {
+          "name": "Hangul & basics",
+          "blurb": "Hangul, pronunciation, greetings, and the first polite patterns."
+        },
+        "beginner2": {
+          "name": "Everyday Korean",
+          "blurb": "Daily conversation, speech levels, and grammar you actually use."
+        },
+        "prep": {
+          "name": "TOPIK I",
+          "blurb": "TOPIK levels 1–2 prep once everyday Korean feels comfortable."
+        }
+      },
+      "chinese": {
+        "beginner1": {
+          "name": "Pinyin & tones",
+          "blurb": "Pinyin, tones, first characters, and greetings you can use right away."
+        },
+        "beginner2": {
+          "name": "Everyday Mandarin",
+          "blurb": "Practical conversation, useful characters, and patterns for daily life."
+        },
+        "prep": {
+          "name": "HSK 1–2",
+          "blurb": "Beginner HSK prep after tones and everyday Mandarin click."
+        }
+      }
     }
   },
   "teachers": {
@@ -138,7 +190,7 @@
       },
       "2": {
         "q": "Which languages can I learn?",
-        "a": "English, Japanese, Korean, and Chinese. Each has Beginner 1 and Beginner 2; exam-prep tracks are coming soon."
+        "a": "English, Japanese, Korean, and Chinese. Each language follows the same path: Foundations → Everyday conversation → exam prep (Cambridge/IELTS starter, JLPT N5–N4, TOPIK I, or HSK 1–2) coming soon."
       },
       "3": {
         "q": "How big are the groups?",

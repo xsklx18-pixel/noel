@@ -28,7 +28,7 @@ export function ScheduleSection() {
                 const languageLabel =
                   slot.language === "any"
                     ? t("anyLanguage")
-                    : `${tc(`languages.${slot.language}`)} · ${tc(`levels.${slot.level}`)}`;
+                    : `${tc(`languages.${slot.language}`)} · ${tc(`tracks.${slot.language}.${slot.level}.name`)}`;
 
                 return (
                   <tr key={slot.id} className="border-t border-black/[0.08]">

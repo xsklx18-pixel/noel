@@ -40,7 +40,7 @@ export function TrialForm() {
         const languageLabel =
           slot.language === "any"
             ? ts("anyLanguage")
-            : `${tc(`languages.${slot.language}`)} · ${tc(`levels.${slot.level}`)}`;
+            : `${tc(`languages.${slot.language}`)} · ${tc(`tracks.${slot.language}.${slot.level}.name`)}`;
         return [
           slot.id,
           `${ts(`days.${slot.dayKey}`)} · ${languageLabel} · MSK ${times.moscow}`,
