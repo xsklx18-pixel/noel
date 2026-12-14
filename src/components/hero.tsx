@@ -10,13 +10,13 @@ export function Hero() {
         <div className="mb-8 flex justify-center animate-fade-up sm:mb-10">
           {/* Centered brand mark — Apple-style product lockup */}
           <span className="block sm:hidden">
-            <BrandLogo size={100} priority />
+            <BrandLogo size={148} priority />
           </span>
           <span className="hidden sm:block md:hidden">
-            <BrandLogo size={120} priority />
+            <BrandLogo size={176} priority />
           </span>
           <span className="hidden md:block">
-            <BrandLogo size={140} priority />
+            <BrandLogo size={208} priority />
           </span>
         </div>
         <h1 className="headline max-w-[900px] text-white animate-fade-up [animation-delay:80ms]">
