@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "title": "Noel — Online language school",
+    "description": "Learn English, Japanese, Korean, or Chinese live on Zoom — from basics to full skills through series, anime, real-life dialogue, and deep analysis of natural speech."
+  },
+  "nav": {
+    "how": "How it works",
+    "courses": "Courses",
+    "teachers": "Teachers",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "bookTrial": "Book free trial"
+  },
+  "hero": {
+    "eyebrow": "Online language school",
+    "title": "Learning a language feels like magic",
+    "subtitle": "Live Zoom classes with native teachers. Learn through series, anime, real-life dialogue, and deep analysis — so natural speech finally clicks and you can use it.",
+    "cta": "Book a free trial",
+    "secondary": "See how it works"
+  },
+  "how": {
+    "title": "How it works",
+    "subtitle": "Three simple steps from curiosity to your first live class.",
+    "steps": {
+      "1": {
+        "title": "Book a free trial",
+        "body": "Tell us your goals and preferred time. We match you with a group."
+      },
+      "2": {
+        "title": "Join a small group",
+        "body": "Max 7 students, 10-lesson cycles designed for adult beginners (18+)."
+      },
+      "3": {
+        "title": "Learn live on Zoom",
+        "body": "Native teachers unpack real speech from series, anime, and dialogue — then you practice until you can use it."
+      }
+    }
+  },
+  "courses": {
+    "title": "Language courses",
+    "subtitle": "Basics to full skills — through series, anime, real-life dialogue, and deep analysis.",
+    "languages": {
+      "english": "English",
+      "japanese": "Japanese",
+      "korean": "Korean",
+      "chinese": "Chinese"
+    },
+    "levels": {
+      "beginner1": "Basics",
+      "beginner2": "Natural speech",
+      "prep": "Full skills"
+    },
+    "comingSoon": "Soon",
+    "tracks": {
+      "english": {
+        "focus": "Series and real dialogue, broken down until you can use them.",
+        "beginner1": {
+          "name": "Basics",
+          "blurb": "Sounds, grammar, first phrases."
+        },
+        "beginner2": {
+          "name": "Natural speech",
+          "blurb": "Series + dialogue, deeply analyzed."
+        },
+        "prep": {
+          "name": "Full skills",
+          "blurb": "Listen, speak, read, write for real life."
+        }
+      },
+      "japanese": {
+        "focus": "Anime, series, and everyday dialogue — analyzed for natural Japanese.",
+        "beginner1": {
+          "name": "Basics",
+          "blurb": "Kana, first patterns, real listening."
+        },
+        "beginner2": {
+          "name": "Natural speech",
+          "blurb": "Anime + dialogue, deeply analyzed."
+        },
+        "prep": {
+          "name": "Full skills",
+          "blurb": "Spoken and written Japanese you can use."
+        }
+      },
+      "korean": {
+        "focus": "Series, dramas, and real dialogue — until natural Korean sticks.",
+        "beginner1": {
+          "name": "Basics",
+          "blurb": "Hangul, pronunciation, first phrases."
+        },
+        "beginner2": {
+          "name": "Natural speech",
+          "blurb": "Dramas + dialogue, deeply analyzed."
+        },
+        "prep": {
+          "name": "Full skills",
+          "blurb": "Listening, speaking, and nuance for life."
+        }
+      },
+      "chinese": {
+        "focus": "Series and real dialogue — tones and rhythm, deeply analyzed.",
+        "beginner1": {
+          "name": "Basics",
+          "blurb": "Pinyin, tones, first characters."
+        },
+        "beginner2": {
+          "name": "Natural speech",
+          "blurb": "Series + dialogue, deeply analyzed."
+        },
+        "prep": {
+          "name": "Full skills",
+          "blurb": "Mandarin you can use in real life."
+        }
+      }
+    }
+  },
+  "teachers": {
+    "title": "Meet our teachers",
+    "subtitle": "Native speakers who unpack real speech — series, dialogue, nuance — so you can use it.",
+    "people": {
+      "maya": {
+        "name": "Maya",
+        "bio": "Native English teacher who turns series and real dialogue into speech you can use."
+      },
+      "yuki": {
+        "name": "Yuki",
+        "bio": "Tokyo-based teacher who analyzes anime and everyday Japanese until it feels natural."
+      },
+      "jiwoo": {
+        "name": "Jiwoo",
+        "bio": "Seoul native who breaks down dramas and real conversation into usable Korean."
+      },
+      "lin": {
+        "name": "Lin",
+        "bio": "Mandarin teacher who uses series and dialogue analysis so tones and speech finally click."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Simple pricing",
+    "subtitle": "One clear price per 10-lesson cycle. No hidden fees.",
+    "amountLabel": "per 10 lessons",
+    "perLesson": "About {amount} per lesson",
+    "features": {
+      "live": "Live Zoom classes with a native teacher",
+      "group": "Small groups — max 7 students",
+      "cycle": "Structured 10-lesson cycle",
+      "adults": "Basics through full skills via real speech (18+)"
+    },
+    "paymentsTitle": "Payment methods",
+    "stripe": "Card via Stripe",
+    "stripeCta": "Pay with card",
+    "stripeTodo": "Stripe Checkout will open here once payment links are configured.",
+    "crypto": "Crypto USDT via Bybit",
+    "cryptoCta": "Pay with USDT",
+    "cryptoHint": "For students in Russia and others who prefer crypto. Contact us on Telegram to complete Bybit USDT payment."
+  },
+  "refund": {
+    "title": "Refund policy",
+    "subtitle": "Straightforward and fair.",
+    "full": "Full refund if you cancel before lesson 2.",
+    "prorated": "After lesson 2 begins, unused lessons are refunded on a prorated basis.",
+    "contact": "Email {email} to request a refund."
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Quick answers before you book.",
+    "items": {
+      "1": {
+        "q": "Who is Noel for?",
+        "a": "Adults (18+) who want live Zoom classes and to understand natural spoken language — through series, anime, real-life dialogue, and deep analysis — not self-paced apps."
+      },
+      "2": {
+        "q": "Which languages can I learn?",
+        "a": "English, Japanese, Korean, and Chinese. Each track goes Basics → Natural speech → Full skills. The core method is learning through series, anime, real-life dialogue, and deep analysis so you can actually use the language."
+      },
+      "3": {
+        "q": "How big are the groups?",
+        "a": "Maximum 7 students per group so everyone gets speaking time."
+      },
+      "4": {
+        "q": "What timezone are classes in?",
+        "a": "We schedule around Moscow time and confirm a fit for your timezone when you book a trial."
+      },
+      "5": {
+        "q": "How do I pay from Russia?",
+        "a": "Card payments run through Stripe where available. You can also pay with USDT via Bybit — message us on Telegram."
+      },
+      "6": {
+        "q": "Is the trial really free?",
+        "a": "Yes. Book a free trial, meet a teacher, and decide if a 10-lesson cycle is right for you."
+      }
+    }
+  },
+  "trial": {
+    "title": "Book a free trial",
+    "subtitle": "Share a few details and we will confirm by email.",
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "nativeLanguage": "Native language",
+      "preferredSlot": "Preferred time slot",
+      "messenger": "Telegram or KakaoTalk (optional)",
+      "language": "Language you want to learn"
+    },
+    "nativeOptions": {
+      "russian": "Russian",
+      "korean": "Korean",
+      "other": "Other"
+    },
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    },
+    "anyLanguage": "Free trial (any language)",
+    "submit": "Request free trial",
+    "submitting": "Sending…",
+    "success": "Thank you! Check your email for confirmation. We will follow up shortly.",
+    "error": "Something went wrong. Please try again or email us directly.",
+    "configMissing": "Bookings are temporarily unavailable. Please email {email} or message us on Telegram."
+  },
+  "footer": {
+    "tagline": "Online language school — natural speech through series, dialogue, and deep analysis.",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "telegram": "Telegram",
+    "rights": "© {year} Noel. All rights reserved.",
+    "backHome": "Back to home"
+  },
+
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: March 14, 2026",
+    "body": "We collect the information you submit on the trial form (name, email, language preferences, and optional messenger handle) to schedule classes and communicate with you. Booking data is stored in our database. We do not sell your personal data. Contact {email} for privacy requests."
+  },
+  "terms": {
+    "title": "Terms of service",
+    "updated": "Last updated: March 14, 2026",
+    "body": "Noel provides live online language classes for adults. Enrollment is for 10-lesson cycles in groups of up to 7. Refunds: full refund before lesson 2; prorated thereafter. Class times may adjust between cohorts with notice. By booking a trial you agree to be contacted about scheduling."
+  },
+  "locale": {
+    "en": "EN",
+    "ru": "RU",
+    "switchTo": "Language"
+  }
+}
