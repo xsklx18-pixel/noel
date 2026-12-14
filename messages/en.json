@@ -39,7 +39,7 @@
   },
   "courses": {
     "title": "Language courses",
-    "subtitle": "Four languages. From basics to full skills — through series, anime, real-life dialogue, and deep analysis, so you grasp natural spoken language and can use it.",
+    "subtitle": "Basics to full skills — through series, anime, real-life dialogue, and deep analysis.",
     "languages": {
       "english": "English",
       "japanese": "Japanese",
@@ -51,62 +51,66 @@
       "beginner2": "Natural speech",
       "prep": "Full skills"
     },
-    "comingSoon": "Coming soon",
+    "comingSoon": "Soon",
     "tracks": {
       "english": {
+        "focus": "Series and real dialogue, broken down until you can use them.",
         "beginner1": {
           "name": "Basics",
-          "blurb": "Sounds, core grammar, and first phrases — while you start hearing how English really sounds."
+          "blurb": "Sounds, grammar, first phrases."
         },
         "beginner2": {
           "name": "Natural speech",
-          "blurb": "Series clips and real-life dialogue, analyzed deeply so natural English sticks and you can use it."
+          "blurb": "Series + dialogue, deeply analyzed."
         },
         "prep": {
           "name": "Full skills",
-          "blurb": "Confident listening, speaking, reading, and writing across real situations — same media-driven method."
+          "blurb": "Listen, speak, read, write for real life."
         }
       },
       "japanese": {
+        "focus": "Anime, series, and everyday dialogue — analyzed for natural Japanese.",
         "beginner1": {
           "name": "Basics",
-          "blurb": "Hiragana, katakana, and first patterns — building the base to hear real Japanese."
+          "blurb": "Kana, first patterns, real listening."
         },
         "beginner2": {
           "name": "Natural speech",
-          "blurb": "Anime, series, and everyday dialogue with deep analysis of how natives actually speak."
+          "blurb": "Anime + dialogue, deeply analyzed."
         },
         "prep": {
           "name": "Full skills",
-          "blurb": "Full spoken and written Japanese you can use — from media nuance to real conversations."
+          "blurb": "Spoken and written Japanese you can use."
         }
       },
       "korean": {
+        "focus": "Series, dramas, and real dialogue — until natural Korean sticks.",
         "beginner1": {
           "name": "Basics",
-          "blurb": "Hangul, pronunciation, and first polite patterns — ready to decode real Korean speech."
+          "blurb": "Hangul, pronunciation, first phrases."
         },
         "beginner2": {
           "name": "Natural speech",
-          "blurb": "Series, dramas, and real-life dialogue broken down so natural Korean becomes usable."
+          "blurb": "Dramas + dialogue, deeply analyzed."
         },
         "prep": {
           "name": "Full skills",
-          "blurb": "Complete skills for real life — listening, speaking, and nuance from the same media method."
+          "blurb": "Listening, speaking, and nuance for life."
         }
       },
       "chinese": {
+        "focus": "Series and real dialogue — tones and rhythm, deeply analyzed.",
         "beginner1": {
           "name": "Basics",
-          "blurb": "Pinyin, tones, and first characters — the base for hearing natural Mandarin."
+          "blurb": "Pinyin, tones, first characters."
         },
         "beginner2": {
           "name": "Natural speech",
-          "blurb": "Series and real-life dialogue with deep analysis of tones, rhythm, and how people actually talk."
+          "blurb": "Series + dialogue, deeply analyzed."
         },
         "prep": {
           "name": "Full skills",
-          "blurb": "Full Mandarin skills you can use — conversation, media, and everyday situations."
+          "blurb": "Mandarin you can use in real life."
         }
       }
     }
