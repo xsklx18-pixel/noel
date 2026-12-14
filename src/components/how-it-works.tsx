@@ -19,7 +19,7 @@ export function HowItWorks() {
 
       <div className="relative z-10">
         <div className="mb-8 flex justify-center">
-          <NoelMonogramMark className="h-10 w-10 text-apple-black/50 sm:h-11 sm:w-11" />
+          <NoelMonogramMark size={56} className="opacity-90 sm:opacity-100" />
         </div>
 
         <SectionHeading title={t("title")} subtitle={t("subtitle")} />
@@ -29,10 +29,7 @@ export function HowItWorks() {
             <FadeIn key={step} delayMs={index * 100}>
               <div className="text-center">
                 <div className="mx-auto mb-4 flex justify-center">
-                  <NoelMonogramMark
-                    decorative
-                    className="h-7 w-7 text-apple-black/35"
-                  />
+                  <NoelMonogramMark decorative size={36} className="opacity-70" />
                 </div>
                 <p className="text-[48px] font-semibold tracking-[-0.03em] text-apple-blue">
                   {step}
