@@ -1,38 +1,9 @@
-import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-type MarkProps = {
-  className?: string;
-  /** CSS pixel size for the crest mark */
-  size?: number;
-  decorative?: boolean;
-};
-
 /**
- * Real Noel crest mark cropped from public/logo.png (not a generic N).
- * Use for monogram accents in How it works.
- */
-export function NoelMonogramMark({
-  className,
-  size = 40,
-  decorative = false,
-}: MarkProps) {
-  return (
-    <Image
-      src="/monogram-crest.png"
-      alt={decorative ? "" : "Noel International Language School"}
-      width={256}
-      height={256}
-      aria-hidden={decorative || undefined}
-      className={cn("object-contain", className)}
-      style={{ width: size, height: size }}
-    />
-  );
-}
-
-/**
- * LV-style repeating field built from the real Noel crest
- * (public/monogram-pattern.png tiles upright + rotated logo crests).
+ * Dense LV-bag-style all-over canvas printed from the real Noel crest
+ * (public/monogram-pattern.png — small upright/rotated crests in a brick grid).
+ * Subtle watermark; no lined-up logo row.
  */
 export function NoelMonogramField({ className }: { className?: string }) {
   return (
@@ -44,15 +15,16 @@ export function NoelMonogramField({ className }: { className?: string }) {
       )}
     >
       <div
-        className="absolute inset-0 opacity-[0.14]"
+        className="absolute inset-0 opacity-[0.22]"
         style={{
           backgroundImage: "url(/monogram-pattern.png)",
           backgroundRepeat: "repeat",
-          backgroundSize: "220px 220px",
+          /* Small tile size = dense bag-print scale */
+          backgroundSize: "148px 148px",
         }}
       />
-      {/* Soft vignette — watermark, not loud LV canvas */}
-      <div className="absolute inset-0 bg-gradient-to-b from-apple-gray/75 via-apple-gray/35 to-apple-gray/90" />
+      {/* Light wash so type stays Apple-clean on top */}
+      <div className="absolute inset-0 bg-apple-gray/55" />
     </div>
   );
 }

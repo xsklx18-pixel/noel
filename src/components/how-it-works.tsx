@@ -1,10 +1,7 @@
 import { useTranslations } from "next-intl";
 import { SectionHeading } from "@/components/section-heading";
 import { FadeIn } from "@/components/fade-in";
-import {
-  NoelMonogramField,
-  NoelMonogramMark,
-} from "@/components/noel-monogram";
+import { NoelMonogramField } from "@/components/noel-monogram";
 
 export function HowItWorks() {
   const t = useTranslations("how");
@@ -15,22 +12,16 @@ export function HowItWorks() {
       id="how"
       className="relative isolate overflow-hidden section-pad section-light"
     >
+      {/* Dense LV-style crest canvas — all-over, not a logo row */}
       <NoelMonogramField />
 
       <div className="relative z-10">
-        <div className="mb-8 flex justify-center">
-          <NoelMonogramMark size={56} className="opacity-90 sm:opacity-100" />
-        </div>
-
         <SectionHeading title={t("title")} subtitle={t("subtitle")} />
 
         <div className="mx-auto mt-20 grid max-w-[980px] gap-16 md:mt-24 md:grid-cols-3 md:gap-10">
           {steps.map((step, index) => (
             <FadeIn key={step} delayMs={index * 100}>
               <div className="text-center">
-                <div className="mx-auto mb-4 flex justify-center">
-                  <NoelMonogramMark decorative size={36} className="opacity-70" />
-                </div>
                 <p className="text-[48px] font-semibold tracking-[-0.03em] text-apple-blue">
                   {step}
                 </p>
