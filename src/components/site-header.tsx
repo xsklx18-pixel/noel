@@ -12,7 +12,6 @@ const LINKS = [
   { href: "/#how", key: "how" as const },
   { href: "/#courses", key: "courses" as const },
   { href: "/#teachers", key: "teachers" as const },
-  { href: "/#schedule", key: "schedule" as const },
   { href: "/#pricing", key: "pricing" as const },
   { href: "/#faq", key: "faq" as const },
 ];

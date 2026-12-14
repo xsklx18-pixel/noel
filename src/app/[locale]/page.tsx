@@ -4,7 +4,6 @@ import { Hero } from "@/components/hero";
 import { HowItWorks } from "@/components/how-it-works";
 import { CoursesSection } from "@/components/courses-section";
 import { TeachersSection } from "@/components/teachers-section";
-import { ScheduleSection } from "@/components/schedule-section";
 import { PricingSection } from "@/components/pricing-section";
 import { RefundSection } from "@/components/refund-section";
 import { FaqSection } from "@/components/faq-section";
@@ -27,7 +26,6 @@ export default async function HomePage({
         <HowItWorks />
         <CoursesSection />
         <TeachersSection />
-        <ScheduleSection />
         <PricingSection />
         <RefundSection />
         <FaqSection />

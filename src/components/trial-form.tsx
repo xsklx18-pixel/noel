@@ -21,7 +21,6 @@ type Status = "idle" | "submitting" | "success" | "error" | "config";
 
 export function TrialForm() {
   const t = useTranslations("trial");
-  const ts = useTranslations("schedule");
   const tc = useTranslations("courses");
   const locale = useLocale();
 
@@ -39,15 +38,15 @@ export function TrialForm() {
         const times = convertFromMoscow(slot.moscowTime);
         const languageLabel =
           slot.language === "any"
-            ? ts("anyLanguage")
+            ? t("anyLanguage")
             : `${tc(`languages.${slot.language}`)} · ${tc(`tracks.${slot.language}.${slot.level}.name`)}`;
         return [
           slot.id,
-          `${ts(`days.${slot.dayKey}`)} · ${languageLabel} · MSK ${times.moscow}`,
+          `${t(`days.${slot.dayKey}`)} · ${languageLabel} · MSK ${times.moscow}`,
         ];
       })
     );
-  }, [tc, ts]);
+  }, [t, tc]);
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

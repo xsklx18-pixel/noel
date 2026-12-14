@@ -7,7 +7,6 @@
     "how": "How it works",
     "courses": "Courses",
     "teachers": "Teachers",
-    "schedule": "Schedule",
     "pricing": "Pricing",
     "faq": "FAQ",
     "bookTrial": "Book free trial"
@@ -137,27 +136,6 @@
       }
     }
   },
-  "schedule": {
-    "title": "Group schedule",
-    "subtitle": "Times shown for Moscow, Seoul, and UTC. Groups stay small — max 7 students.",
-    "columns": {
-      "group": "Group",
-      "moscow": "Moscow",
-      "seoul": "Seoul",
-      "utc": "UTC"
-    },
-    "days": {
-      "mon": "Monday",
-      "tue": "Tuesday",
-      "wed": "Wednesday",
-      "thu": "Thursday",
-      "fri": "Friday",
-      "sat": "Saturday",
-      "sun": "Sunday"
-    },
-    "anyLanguage": "Free trial (any language)",
-    "note": "Exact Zoom links are sent after enrollment. Schedule may vary by cohort."
-  },
   "pricing": {
     "title": "Simple pricing",
     "subtitle": "One clear price per 10-lesson cycle. No hidden fees.",
@@ -202,7 +180,7 @@
       },
       "4": {
         "q": "What timezone are classes in?",
-        "a": "We publish Moscow, Seoul, and UTC times for every slot so you can pick what fits."
+        "a": "We schedule around Moscow time and confirm a fit for your timezone when you book a trial."
       },
       "5": {
         "q": "How do I pay from Russia?",
@@ -230,6 +208,16 @@
       "korean": "Korean",
       "other": "Other"
     },
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    },
+    "anyLanguage": "Free trial (any language)",
     "submit": "Request free trial",
     "submitting": "Sending…",
     "success": "Thank you! Check your email for confirmation. We will follow up shortly.",

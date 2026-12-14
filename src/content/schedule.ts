@@ -1,6 +1,6 @@
 export type TimeSlot = {
   id: string;
-  /** Weekday label key under messages schedule.days.* */
+  /** Weekday label key under messages trial.days.* */
   dayKey: "mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun";
   /** Clock time in Moscow (Europe/Moscow) — source of truth for display */
   moscowTime: string;
@@ -9,8 +9,7 @@ export type TimeSlot = {
 };
 
 /**
- * Group slots shown with Moscow / Seoul / UTC conversions on the site.
- * Edit this file to change the public schedule.
+ * Preferred trial slots for the booking form (public group schedule is hidden for now).
  */
 export const scheduleSlots: TimeSlot[] = [
   {
