@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import { siteConfig } from "@/content/courses";
 import { SiteFooter } from "@/components/site-footer";
+import { BrandLogo } from "@/components/brand-logo";
 
 export default async function PrivacyPage({
   params,
@@ -16,9 +17,13 @@ export default async function PrivacyPage({
   return (
     <>
       <header className="bg-apple-black px-6 py-10 text-white sm:px-8">
-        <div className="mx-auto max-w-[680px]">
-          <Link href="/" className="text-[21px] font-semibold tracking-[-0.02em]">
-            Noel
+        <div className="mx-auto flex max-w-[680px] justify-center">
+          <Link
+            href="/"
+            aria-label="Noel International Language School — Home"
+            className="inline-flex"
+          >
+            <BrandLogo size={48} className="h-12 w-12" />
           </Link>
         </div>
       </header>

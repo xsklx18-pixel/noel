@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { BrandLogo } from "@/components/brand-logo";
 
 export function Hero() {
   const t = useTranslations("hero");
@@ -6,9 +7,18 @@ export function Hero() {
   return (
     <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-black text-white">
       <div className="relative mx-auto flex w-full max-w-[980px] flex-col items-center px-6 pb-24 pt-28 text-center sm:px-8">
-        <p className="mb-3 text-[17px] font-semibold tracking-[-0.01em] text-apple-blue animate-fade-up sm:text-[19px]">
-          Noel
-        </p>
+        <div className="mb-8 flex justify-center animate-fade-up sm:mb-10">
+          {/* Centered brand mark — Apple-style product lockup */}
+          <span className="block sm:hidden">
+            <BrandLogo size={148} priority />
+          </span>
+          <span className="hidden sm:block md:hidden">
+            <BrandLogo size={176} priority />
+          </span>
+          <span className="hidden md:block">
+            <BrandLogo size={208} priority />
+          </span>
+        </div>
         <h1 className="headline max-w-[900px] text-white animate-fade-up [animation-delay:80ms]">
           {t("title")}
         </h1>

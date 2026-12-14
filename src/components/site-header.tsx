@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Menu, X } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { LocaleSwitcher } from "@/components/locale-switcher";
+import { BrandLogo } from "@/components/brand-logo";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
@@ -28,6 +29,9 @@ export function SiteHeader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const leftLinks = LINKS.slice(0, 3);
+  const rightLinks = LINKS.slice(3);
+
   return (
     <header
       className={cn(
@@ -37,36 +41,62 @@ export function SiteHeader() {
           : "bg-apple-black/72 backdrop-blur-[20px] backdrop-saturate-150"
       )}
     >
-      <div className="mx-auto flex h-full max-w-[980px] items-center justify-between px-5 sm:px-6">
-        <Link
-          href="/"
-          className="text-[19px] font-semibold tracking-[-0.02em] text-white"
-        >
-          Noel
-        </Link>
-
-        <nav className="hidden items-center gap-8 text-[12px] text-white/80 lg:flex">
-          {LINKS.map((link) => (
+      {/* Desktop: Apple-style centered logo with flanking links */}
+      <div className="mx-auto hidden h-full max-w-[1020px] items-center justify-between gap-4 px-5 sm:px-6 lg:flex">
+        <nav className="flex flex-1 items-center justify-end gap-7 text-[12px] text-white/80">
+          {leftLinks.map((link) => (
             <a
               key={link.key}
               href={link.href}
-              className="transition-opacity hover:opacity-100 hover:text-white"
+              className="transition-opacity hover:text-white"
             >
               {t(link.key)}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-5 lg:flex">
-          <LocaleSwitcher />
-          <a href="/#trial" className="text-[12px] text-white/80 hover:text-white">
-            {t("bookTrial")}
-          </a>
-        </div>
+        <Link
+          href="/"
+          className="mx-5 flex shrink-0 items-center justify-center"
+          aria-label="Noel International Language School — Home"
+        >
+          <BrandLogo size={36} className="h-9 w-9" />
+        </Link>
 
+        <div className="flex flex-1 items-center justify-start gap-7 text-[12px] text-white/80">
+          <nav className="flex items-center gap-7">
+            {rightLinks.map((link) => (
+              <a
+                key={link.key}
+                href={link.href}
+                className="transition-opacity hover:text-white"
+              >
+                {t(link.key)}
+              </a>
+            ))}
+          </nav>
+          <div className="ml-auto flex items-center gap-5">
+            <LocaleSwitcher />
+            <a href="/#trial" className="text-white/80 hover:text-white">
+              {t("bookTrial")}
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile */}
+      <div className="mx-auto flex h-full max-w-[980px] items-center justify-between px-5 sm:px-6 lg:hidden">
+        <span className="w-8" aria-hidden />
+        <Link
+          href="/"
+          className="flex items-center justify-center"
+          aria-label="Noel International Language School — Home"
+        >
+          <BrandLogo size={34} className="h-[34px] w-[34px]" />
+        </Link>
         <button
           type="button"
-          className="p-1 text-white lg:hidden"
+          className="p-1 text-white"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
