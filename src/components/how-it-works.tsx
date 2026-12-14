@@ -1,7 +1,6 @@
 import { useTranslations } from "next-intl";
 import { SectionHeading } from "@/components/section-heading";
 import { FadeIn } from "@/components/fade-in";
-import { NoelMonogramField } from "@/components/noel-monogram";
 
 export function HowItWorks() {
   const t = useTranslations("how");
@@ -12,9 +11,6 @@ export function HowItWorks() {
       id="how"
       className="relative isolate overflow-hidden section-pad section-light"
     >
-      {/* Dense LV-style crest canvas — all-over, not a logo row */}
-      <NoelMonogramField />
-
       <div className="relative z-10">
         <SectionHeading title={t("title")} subtitle={t("subtitle")} />
 
